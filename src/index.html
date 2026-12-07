@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#f5f6f8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="练记">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="format-detection" content="telephone=no">
+<title>练记 · 训练与饮食记录</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+  <header class="hd" id="hd"></header>
+  <main id="view"></main>
+  <nav id="nav">
+    <button data-tab="train" class="on">
+      <svg viewBox="0 0 24 24"><path d="M3.5 9v6M20.5 9v6M7 6.5v11M17 6.5v11M7 12h10"/></svg>
+      <span>训练</span>
+    </button>
+    <button data-tab="record">
+      <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="17" rx="2.5"/><path d="M8 3v3M16 3v3M8 10h8M8 14h5M8 18h3"/></svg>
+      <span>记录</span>
+    </button>
+    <button data-tab="diet">
+      <svg viewBox="0 0 24 24"><path d="M6.5 3.5v7a3 3 0 0 0 6 0v-7M9.5 10.5V21"/><path d="M17.5 3.5c-1.4 1.3-1.9 3.3-1.9 5.6 0 1.4.8 2.4 1.9 2.4V21"/></svg>
+      <span>饮食</span>
+    </button>
+    <button data-tab="stat">
+      <svg viewBox="0 0 24 24"><path d="M5 20v-8M12 20V5M19 20v-5"/></svg>
+      <span>统计</span>
+    </button>
+  </nav>
+</div>
+
+<div id="overlay"></div>
+
+<div class="mask" id="mask"></div>
+<div class="sheet" id="sheet">
+  <div class="sh-grab"></div>
+  <div class="sh-h">
+    <div class="st" id="shTitle"></div>
+    <button class="ibtn" id="shClose" style="width:30px;height:30px;border-radius:9px">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="sh-b" id="shBody"></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="js/core.js"></script>
+<script src="js/train.js"></script>
+<script src="js/train-act.js"></script>
+<script src="js/diet.js"></script>
+<script src="js/record.js"></script>
+<script src="js/stats.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
