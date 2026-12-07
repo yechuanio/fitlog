@@ -33,7 +33,9 @@
 
 ## 直接使用
 
-打开 `dist/练记.html`（`dist/index.html` 是同一份文件，方便托管）。
+打开 `docs/练记.html`（`docs/index.html` 是同一份文件，也是 GitHub Pages 的入口）。
+
+在线版：<https://yechuanio.github.io/fitlog/>
 
 ## 装到安卓手机
 
@@ -51,7 +53,7 @@
 node build.js
 ```
 
-生成 `dist/练记.html` 和 `dist/index.html`。
+生成 `docs/练记.html` 和 `docs/index.html`。
 
 ## 结构
 
@@ -68,7 +70,7 @@ src/
     stats.js        统计页
     main.js         路由、头部、设置页、事件绑定
 build.js            打包脚本
-dist/               构建产物
+docs/               构建产物（GitHub Pages 发布目录）
 ```
 
 ## 数据

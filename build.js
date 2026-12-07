@@ -15,7 +15,7 @@ html = html.replace(/<script src="([^"]+)"><\/script>/g, (m, f) => {
   return '<script>\n/* ' + f + ' */\n' + js + '\n</script>';
 });
 
-const outDir = path.join(root, 'dist');
+const outDir = path.join(root, 'docs');
 if (!fs.existsSync(outDir)) fs.mkdirSync(outDir, { recursive: true });
 const out = path.join(outDir, '练记.html');
 fs.writeFileSync(out, html, 'utf8');
